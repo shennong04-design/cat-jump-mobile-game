@@ -1,0 +1,17 @@
+{
+  "name": "猫咪跳一跳",
+  "short_name": "猫跳跳",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#eaf8ff",
+  "theme_color": "#78d9ff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/cat.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

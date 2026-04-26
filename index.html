@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#78d9ff" />
+  <title>猫咪跳一跳</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">JUMP CAT</p>
+        <h1>猫咪跳一跳</h1>
+      </div>
+      <button id="soundBtn" class="icon-btn" type="button" aria-label="音效开关">🔇</button>
+    </header>
+
+    <section class="stats" aria-label="游戏状态">
+      <div class="stat-card">
+        <span>当前分数</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>最高分</span>
+        <strong id="best">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>连击</span>
+        <strong id="combo">0</strong>
+      </div>
+    </section>
+
+    <section class="stage">
+      <canvas id="game" aria-label="猫咪跳一跳游戏画布"></canvas>
+
+      <div id="screen" class="screen">
+        <div class="panel">
+          <img class="cat-avatar" src="assets/cat.png" alt="猫咪角色" />
+          <h2 id="screenTitle">准备起跳</h2>
+          <p id="screenText">按住屏幕蓄力，松手让猫咪跳到下一个平台。越接近中心，得分越高。</p>
+          <button id="startBtn" class="primary" type="button">开始游戏</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips">
+      <p><strong>玩法：</strong>长按蓄力，松手起跳。蓝色箭头会提示大致跳跃距离。</p>
+      <p><strong>手机优先：</strong>单指即可游玩，也支持电脑鼠标。</p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
